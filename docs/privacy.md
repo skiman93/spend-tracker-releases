@@ -6,8 +6,9 @@ title: Privacy and security
 
 [← Home](index.md)
 
-**What leaves your computer:** only requests to SimpleFIN Bridge to fetch your accounts and transactions,
-when the app opens and when you press Sync. Nothing else.
+**What leaves your computer:** requests to SimpleFIN Bridge to fetch your accounts and transactions, when
+the app opens and when you press Sync, and, only if you turn update checks on, one request to GitHub for the
+list of Spend Tracker releases. Nothing else.
 
 **What doesn't:** your transactions, balances, settings and backups stay on your computer. There is no Spend
 Tracker server, no account, no analytics and no crash reporting. If an opt-in, anonymous usage count is ever
@@ -25,7 +26,11 @@ changes every launch. Other programs and websites can't open them.
 **Bill reminders** export as an `.ics` file you import into your calendar yourself. The app never connects to
 your calendar.
 
-**Updates:** when update checks arrive, they will be opt-in and ask before installing anything.
+**Updates (version 0.2.0 and later):** update checks are off until you say yes. The app asks once, the first
+time it starts, and you can change it any time on the Updates page. When they're on, the app asks GitHub for
+this project's public list of releases each time it starts, and when you press Check for updates. Nothing else
+is sent: no account, no ID and nothing about your data, only what every web request carries (your IP address
+and the app's version). Nothing is downloaded or installed unless you choose Update now.
 
 Found a security problem? Please open an issue that says only that you found one, without details, and we'll
 arrange a private way to share them.
