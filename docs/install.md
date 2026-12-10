@@ -6,16 +6,8 @@ title: Install
 
 [← Home](index.md)
 
-Download the file for your computer from the
-[Releases page](https://github.com/skiman93/spend-tracker-releases/releases):
-
-| Computer | File |
-| --- | --- |
-| Windows 10 or 11 (64-bit) | `Spend-Tracker-Setup-<version>-x64.exe` |
-| Mac with Apple silicon (M1 or later) | `Spend-Tracker-<version>-arm64.dmg` |
-| Mac with an Intel processor | `Spend-Tracker-<version>-x64.dmg` |
-
-Not sure which Mac you have? Open the Apple menu → **About This Mac**. "Chip: Apple M…" means Apple silicon.
+Get the installer for your computer from the **[Download page](download.md)**: one link each for Windows,
+Mac with Apple silicon and Mac with an Intel processor.
 
 Each release lists a SHA-256 checksum for every file, so you can check that a download wasn't changed.
 
@@ -23,7 +15,7 @@ Each release lists a SHA-256 checksum for every file, so you can check that a do
 
 Signing certificates cost money each year, so early releases are unsigned. Your computer will warn you the
 first time. That warning means "we don't know who made this"; it doesn't mean a virus was found. Only download
-Spend Tracker from the Releases page above.
+Spend Tracker from the Download page or this project's Releases page.
 
 ### Windows
 
