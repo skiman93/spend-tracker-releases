@@ -9,13 +9,13 @@ title: Download
 Pick your computer. The download starts right away.
 
 <!-- download-links:start (updated by the release workflow; edit the workflow, not these lines) -->
-**Version 0.2.0** ([what's new](https://github.com/skiman93/spend-tracker-releases/releases/tag/v0.2.0))
+**Version 0.2.1** ([what's new](https://github.com/skiman93/spend-tracker-releases/releases/tag/v0.2.1))
 
 | Your computer | Download |
 | --- | --- |
-| **Windows** 10 or 11 (64-bit) | [⬇ Download for Windows](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.0/Spend-Tracker-Setup-0.2.0-x64.exe) |
-| **Mac with Apple silicon** (M1 or later) | [⬇ Download for Apple silicon Mac](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.0/Spend-Tracker-0.2.0-arm64.dmg) |
-| **Mac with an Intel processor** | [⬇ Download for Intel Mac](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.0/Spend-Tracker-0.2.0-x64.dmg) |
+| **Windows** 10 or 11 (64-bit) | [⬇ Download for Windows](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.1/Spend-Tracker-Setup-0.2.1-x64.exe) |
+| **Mac with Apple silicon** (M1 or later) | [⬇ Download for Apple silicon Mac](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.1/Spend-Tracker-0.2.1-arm64.dmg) |
+| **Mac with an Intel processor** | [⬇ Download for Intel Mac](https://github.com/skiman93/spend-tracker-releases/releases/download/v0.2.1/Spend-Tracker-0.2.1-x64.dmg) |
 <!-- download-links:end -->
 
 Not sure which Mac you have? Open the Apple menu → **About This Mac**. "Chip: Apple M…" means Apple silicon.
