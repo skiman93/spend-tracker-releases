@@ -10,13 +10,15 @@ recurring charges, budgets, bills, debts and payoff plans.
 
 - **Your data stays on your computer.** No Spend Tracker server, no account to create.
 - **Read-only.** It can never move money or change anything at your bank.
-- **No tracking.** It only talks to SimpleFIN, when it opens and when you press Sync.
+- **No tracking.** It only talks to SimpleFIN, when it opens and when you press Sync, and to GitHub for new
+  versions if you turn update checks on.
 
-**Early preview:** there are no public downloads yet. They will appear on the
-[Releases page](https://github.com/skiman93/spend-tracker-releases/releases).
+**[⬇ Download Spend Tracker](download.md)** for Windows or Mac. It's an early preview: the installers aren't
+signed yet, so the [install guide](install.md) shows how to get past your computer's warning.
 
 ## Guides
 
+- [Download](download.md)
 - [Install](install.md)
 - [Connect your bank](connect-bank.md)
 - [Use it on more than one computer](more-computers.md)
